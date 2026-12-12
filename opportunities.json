@@ -618,6 +618,46 @@
         "free",
         "slovenia"
       ]
+    },
+    {
+      "title": "The St. Regis Venice Open Call – Architecture Installation",
+      "fee": "free",
+      "link": "https://www.artelier.com/st-regis-open-call",
+      "description": "The St. Regis Venice and the art consultancy Artelier invite architects, design studios and artists working with architecture to propose a temporary installation at the hotel on the Grand Canal, open from May to November 2027, during the Venice Architecture Biennale. The selected project receives a €7,500 fee covering production, logistics, installation, insurance and interpretation, plus curatorial, technical and installation support and accommodation for site visits. Free to apply; proposals by email to opencall@artelier.co.uk. Deadline 5 January 2027, 23:59 GMT. artelier.com",
+      "deadline": "2027-01-05",
+      "source": "Artelier / The St. Regis Venice",
+      "type": "commission",
+      "score": 7,
+      "continent": "Europe",
+      "manual": true,
+      "keywords": [
+        "installation",
+        "architecture",
+        "commission",
+        "venice",
+        "spatial",
+        "free"
+      ]
+    },
+    {
+      "title": "grid next 2027 – Emerging Artists Showcase (Tokyo)",
+      "fee": "free",
+      "link": "https://biscuitgallery.com/gridnext-2027/?lang=en",
+      "description": "biscuit gallery (Shinjuku, Tokyo) and THEO (Seoul) invite artists up to 40, of any nationality, working mainly in two- or three-dimensional media to apply for grid next 2027. Around ten artists will be selected for a group exhibition at biscuit gallery, tentatively 24 April – 9 May 2027. Awards include a solo or group exhibition at the gallery or an art-fair slot, and a residency of up to two weeks at biscuit gallery karuizawa with travel and accommodation covered. No submission or exhibition fee. Apply online with portfolio images, statement and CV. Deadline 31 January 2027. biscuitgallery.com",
+      "deadline": "2027-01-31",
+      "source": "biscuit gallery × THEO",
+      "type": "open_call",
+      "score": 6,
+      "continent": "Asia",
+      "manual": true,
+      "keywords": [
+        "emerging artists",
+        "exhibition",
+        "residency",
+        "japan",
+        "international",
+        "free"
+      ]
     }
   ]
 }
